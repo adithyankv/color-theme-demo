@@ -1,0 +1,4 @@
+body {
+  background-color: oklch(10% 0 0);
+  color: oklch(90% 0 0)
+}
