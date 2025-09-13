@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <title>Color theme</title>
     <link rel="stylesheet" href="styles.css"/>
+    <script src="script.js" defer></script>
   </head>
   <body>
     <h1>This is a heading</h1>
@@ -16,14 +17,22 @@
       <button>Click</button>
     </article>
 
-    <p>
-      Lightness <input type="range" min=0 max=360>
-    </p>
-    <p>
-      Chroma <input type="range" min=0 max=360>
-    </p>
-    <p>
-      Hue <input type="range" min=0 max=360>
-    </p>
+    <div class="color-sliders-container">
+      <div class="slider-group">
+        <label for="light">Light</label>
+        <input id="light" type="range" min=0 max=100>
+        <span id="light-value">0</span>
+      </div>
+      <div class="slider-group">
+        <label for="chroma">Chroma</label>
+        <input id="chroma" type="range" min=0 max=100>
+        <span id="chroma-value">0</span>
+      </div>
+      <div class="slider-group">
+        <label for="hue">Hue</label>
+        <input id="hue" type="range" min=0 max=360>
+        <span id="hue-value">0</span>
+      </div>
+    <div>
   </body>
 </html>

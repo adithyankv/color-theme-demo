@@ -2,3 +2,26 @@ body {
   background-color: oklch(10% 0 0);
   color: oklch(90% 0 0)
 }
+
+@media (prefers-color-scheme: light) {
+  body {
+    background-color: oklch(90% 0 0);
+    color: oklch(10% 0 0)
+  }
+}
+
+.color-sliders-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.slider-group {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.color-sliders-container label {
+  width: 90px;
+  text-align: right;
+}
